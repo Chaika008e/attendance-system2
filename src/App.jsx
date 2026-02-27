@@ -1,4 +1,5 @@
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import Dashboard from "./pages/Dashboard";
 import Profile from "./pages/Profile";
 import Login from "./pages/Login";
@@ -30,6 +31,7 @@ function App() {
           element={<StdCheckClass />}
         />
       </Routes>
+      <SpeedInsights />
     </Router>
   );
 }
